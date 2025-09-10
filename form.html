@@ -1,0 +1,41 @@
+<html>
+	<head>
+		<title>form</title>
+		<style>
+				h1
+				{
+					text-align:center;
+					color:black;
+				}
+				body
+				{
+					color:black;
+					background:conic-gradient(#CC66FF,#99FFCC,#9669FE,#66FFCC);
+				}
+			</style>
+	</head>
+	 <body bgcolor="Skyblue">
+ <form method ="post" action="form1.php">
+ <fieldset>
+<center>
+ <legend><h1><u><b>REGISTRATION FORM</u></b></h1></legend>
+ 
+ <label>Name</label> : <input type ="TEXT" placeholder="FIRST NAME" name="na" required>
+	<br><br><label>password</label> :
+	<input type="password" placeholder="password" name="pa" required><br><br>
+	<label>E-Mail</label>:<input type="email" value="email" name="email"><br>
+<label>GENDER</label> : <input type="RADIO" name ="ge" value="male" required>male
+ <input type="RADIO" NAME ="ge" value="female" >FEMALE<br>
+ <label>City</label>
+		<select name="ci">
+		<option value="select">select</option>
+		<option value="Bhavnagar">Bhavnagar</option>
+		<option value="Ahmedabad">Ahmedabad</option>
+		<option value="Surat">surat</option>
+		<option value="Baroda">Baroda</option>
+		</select><br><br>
+
+<input type="submit" value="SUBMIT" name="txts" 
+</center>
+  </body>
+</html>  
